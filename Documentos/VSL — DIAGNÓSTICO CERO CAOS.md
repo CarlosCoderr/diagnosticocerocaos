@@ -114,7 +114,7 @@
 > tu oferta definida, con tus programas separados de tus servicios,
 > y la ruta recomendada: qué armar primero, en qué orden, y qué no tocar todavía.
 >
-> Cuesta **[PRECIO FINAL: S/ 197–297]**. Y no es gratis a propósito. Lo gratis atrae a quien solo pregunta el precio y se va. Yo quiero trabajar con quien va en serio.
+> Cuesta **S/ 300**. Y no es gratis a propósito. Lo gratis atrae a quien solo pregunta el precio y se va. Yo quiero trabajar con quien va en serio.
 >
 > Si después decides que armemos el sistema juntos y contratas dentro de los 7 días, lo que pagaste se descuenta del setup. Si prefieres llevarte el documento y ejecutarlo con otra persona, es tuyo.
 >
@@ -170,7 +170,7 @@
 
 ## PENDIENTES ANTES DE GRABAR
 
-1. **[PRECIO FINAL]** del Diagnóstico (S/ 197, 247 o 297).
+1. **[PRECIO FINAL]** del Diagnóstico (S/ 300).
 2. **[GARANTÍA]**: decide si ofreces la devolución sugerida; no inventé ninguna.
 3. **[VIDEO DUEÑA] y [CAPTURA REAL]**: el permiso, el video y las capturas existen; falta recortarlos y cargarlos.
 4. **Plataforma y formato:** dónde vive el video y si lo grabas a cámara o con pantalla.

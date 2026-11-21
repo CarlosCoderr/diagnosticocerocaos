@@ -110,7 +110,7 @@ Te dicen que necesitas una web más bonita, reels virales y una agencia que te t
 | **Ruta recomendada** | Qué armar primero, en qué orden y qué no tocar todavía. |
 | **Documento escrito** | Todo lo anterior en un archivo tuyo. Lo puedes ejecutar con quien quieras. |
 
-**Precio:** `[PRECIO FINAL: S/ 197–297]`
+**Precio:** `S/ 300`
 
 **Lo que pasa con el pago:** si después del diagnóstico decides que armemos el sistema juntos y contratas dentro de los 7 días, lo que pagaste se descuenta del setup. Si prefieres ejecutarlo con otra persona, el documento es tuyo.
 

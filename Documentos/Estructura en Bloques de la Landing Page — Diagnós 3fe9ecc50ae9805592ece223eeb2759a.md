@@ -13,7 +13,7 @@
 6. **BLOQUE 6: La Solución (El Método Cero Caos)**
     ◦ **Contenido:** Explicación visual en tabla o pasos de tu metodología de 4 etapas: Diagnóstico $\rightarrow$ Infraestructura $\rightarrow$ Capacitación $\rightarrow$ Motor de tráfico (pauta el día 15).   
 7. **BLOQUE 7: La Oferta (Qué incluye el Diagnóstico)**
-    ◦ **Contenido:** Desglose exacto de los entregables de tu sesión de 60-90 minutos y el documento escrito. Se especifica el precio (**S/ 297**) y el incentivo de descuento sobre el setup si contratan en 7 días.   
+    ◦ **Contenido:** Desglose exacto de los entregables de tu sesión de 60-90 minutos y el documento escrito. Se especifica el precio (**S/ 300**) y el incentivo de descuento sobre el setup si contratan en 7 días.   
 8. **BLOQUE 8: La Prueba Social (El Caso Real)**
     ◦ **Contenido:** El caso documentado de la agencia de marketing para centros estéticos (S/ 170 de pauta y 17 leads en la primera semana, y cierre de S/ 3,000 en menos de 10 días), respaldado con capturas reales y aviso transparente.   
 9. **BLOQUE 9: Sobre Mí (Autoridad de Trinchera)**

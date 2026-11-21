@@ -9,11 +9,11 @@ import "./landing.css";
 export const metadata: Metadata = {
   title: "Diagnóstico Cero Caos · Carlos Coder",
   description:
-    "Ordena tu oferta, arma el camino por donde te compran y enciende la pauta el día 15. Empieza con el Diagnóstico Cero Caos de S/ 297.",
+    "Ordena tu oferta, arma el camino por donde te compran y enciende la pauta el día 15. Empieza con el Diagnóstico Cero Caos de S/ 300.",
 };
 
 const WA_NUMBER = "51921926452";
-const WA_URL = `https://wa.me/${WA_NUMBER}?text=Hola%20Carlos%2C%20quiero%20ordenar%20mi%20negocio.%20Escribo%20desde%20la%20landing%20por%20el%20Diagn%C3%B3stico%20Cero%20Caos%20de%20S%2F%20297.`;
+const WA_URL = `https://wa.me/${WA_NUMBER}?text=Hola%20Carlos%2C%20quiero%20ordenar%20mi%20negocio.%20Escribo%20desde%20la%20landing%20por%20el%20Diagn%C3%B3stico%20Cero%20Caos%20de%20S%2F%20300.`;
 const CTA = "Quiero mi Diagnóstico Cero Caos";
 
 const MIRROR = [
@@ -195,7 +195,7 @@ const OFFER_INCLUDES = [
   {
     icon: "credit",
     title: "Beneficio clave",
-    text: "El pago de los S/ 297 se descuenta al 100% si decides contratar la implementación del Método Cero Caos Completo dentro de los 7 días siguientes.",
+    text: "El pago de los S/ 300 se descuenta al 100% si decides contratar la implementación del Método Cero Caos Completo dentro de los 7 días siguientes.",
   },
 ];
 
@@ -268,7 +268,7 @@ const RISK = [
     guarantee: true,
   },
   {
-    title: "Tus S/ 297 no se pierden",
+    title: "Tus S/ 300 no se pierden",
     text: "Si decides avanzar dentro de los 7 días, se descuentan completos de tu primer pago.",
   },
   {
@@ -339,13 +339,13 @@ export default function LandingWhatsappPage() {
           </h1>
           <p className="hero-sub">
             El Método Cero Caos ordena tu oferta, arma tu camino de compra y enciende tu pauta{" "}
-            <span className="strong">recién el día 15</span>, sobre una base que ya puede convertir. Empiezas con un Diagnóstico de S/ 297 que se descuenta por completo si decides avanzar.
+            <span className="strong">recién el día 15</span>, sobre una base que ya puede convertir. Empiezas con un Diagnóstico de S/ 300 que se descuenta por completo si decides avanzar.
           </p>
 
           <VslPlayer />
           <div className="cta-stack" style={{ marginTop: 0 }}>
             <Cta />
-            <p className="micro">Pago único de S/ 297 · Recibes tu Manual Cero Caos máximo 2 días hábiles después de tu sesión, o te devuelvo lo que pagaste.</p>
+            <p className="micro">Pago único de S/ 300 · Recibes tu Manual Cero Caos máximo 2 días hábiles después de tu sesión, o te devuelvo lo que pagaste.</p>
           </div>
         </div>
       </section>
@@ -628,7 +628,7 @@ export default function LandingWhatsappPage() {
           <div className="ticket offer-ticket">
             <p className="offer-name">Diagnóstico Cero Caos</p>
             <p className="price">
-              S/ 297 <span>(pago único)</span>
+              S/ 300 <span>(pago único)</span>
             </p>
             <ul className="offer-list">
               {OFFER_INCLUDES.map((o) => (
@@ -645,7 +645,7 @@ export default function LandingWhatsappPage() {
             </ul>
             <div className="offer-cta">
               <Cta>Quiero agendar mi Diagnóstico Cero Caos</Cta>
-              <p className="micro">Pago único de S/ 297 · Recibes tu Manual Cero Caos máximo 2 días hábiles después de tu sesión, o te devuelvo lo que pagaste.</p>
+              <p className="micro">Pago único de S/ 300 · Recibes tu Manual Cero Caos máximo 2 días hábiles después de tu sesión, o te devuelvo lo que pagaste.</p>
             </div>
           </div>
 

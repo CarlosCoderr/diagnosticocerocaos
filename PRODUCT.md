@@ -24,14 +24,14 @@ One person does the landing, automation, training and ads, and stays on to opera
 
 ## Operating Context
 
-Sources of truth, in the project root: `PÁGINA DE VENTA — DIAGNÓSTICO CERO CAOS.md` (full page copy, 12 sections), `VSL — DIAGNÓSTICO CERO CAOS.md` (video script), `Estructura en Bloques de la Landing Page …md` (12-block order; latest, states price S/ 297). Voice: first person, direct, Peruvian Spanish, short punchy closers.
+Sources of truth, in the project root: `PÁGINA DE VENTA — DIAGNÓSTICO CERO CAOS.md` (full page copy, 12 sections), `VSL — DIAGNÓSTICO CERO CAOS.md` (video script), `Estructura en Bloques de la Landing Page …md` (12-block order; latest, states price S/ 300). Voice: first person, direct, Peruvian Spanish, short punchy closers.
 
 ## Capabilities and Constraints
 
 - Single CTA: WhatsApp, with a preloaded message (text in the copy doc).
 - Everything in soles. One real case only, never presented as a guarantee. No false urgency, countdowns, scarcity, struck-through "values", bonuses, testimonials or the word "embudo".
 - Visible results disclaimer and Terms/Privacy links are required (Meta rejects landings without them).
-- Price: S/ 297 (blocks doc); earlier copy said a S/ 197–297 range. Open: the guarantee (no guarantee is shown until the user decides), the payment method, the WhatsApp number, the final legal URLs.
+- Price: S/ 300 (blocks doc). Open: the guarantee (no guarantee is shown until the user decides), the payment method, the WhatsApp number, the final legal URLs.
 
 ## Brand Commitments
 

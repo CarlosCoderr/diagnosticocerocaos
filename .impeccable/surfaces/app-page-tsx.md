@@ -9,7 +9,7 @@ related_targets: []
 
 Mode: Persuade. Visitor: Lucía, expert with audience. Action: WhatsApp Carlos. Proof: one real case, pending captures.
 Pinned by the user: the seven reference screenshots (white sheet, oversized tight grotesk, serif-italic accents, one tactile hero object, hairline grid, pill buttons, ticket card). The roll is skipped; the pin wins.
-Unresolved: price S/ 297 assumed from the blocks doc; guarantee undecided (not shown); WhatsApp number, payment method, legal URLs, captures, owner video, VSL file, Carlos photo.
+Unresolved: price S/ 300 assumed from the blocks doc; guarantee undecided (not shown); WhatsApp number, payment method, legal URLs, captures, owner video, VSL file, Carlos photo.
 
 ## Direction contract
 

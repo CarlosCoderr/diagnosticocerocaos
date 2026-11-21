@@ -1,10 +1,10 @@
 # LANDING PAGE — Copy de venta: Diagnóstico Cero Caos
-**Marca:** Carlos Coder · **Método:** Cero Caos · **Versión 4 · 18 nov 2026** · *Este documento refleja exactamente el texto que hoy está publicado en `app/page.tsx`. Si cambias la página, cambia este archivo.*
+**Marca:** Carlos Coder · **Método:** Cero Caos · **Versión 5 · 21 nov 2026** · *Este documento refleja exactamente el texto que hoy está publicado en `app/page.tsx`. Si cambias la página, cambia este archivo.*
 
 > **Rubro:** arquitectura y sistemas de venta digital para marcas personales.
-> **Decisión de diseño:** **UNA sola llamada a la acción en toda la página: el botón de WhatsApp directo.** Todos los botones (hero, oferta y cierre) hacen lo mismo; no hay segundo botón, ni agenda, ni descarga, ni formulario. Una sola puerta de entrada, el **Diagnóstico Cero Caos (S/ 297)**, con un solo camino por ahora: WhatsApp.
+> **Decisión de diseño:** **UNA sola llamada a la acción en toda la página: el botón de WhatsApp directo.** Todos los botones (hero, oferta y cierre) hacen lo mismo; no hay segundo botón, ni agenda, ni descarga, ni formulario. Una sola puerta de entrada, el **Diagnóstico Cero Caos (S/ 300)**, con un solo camino por ahora: WhatsApp.
 > **Proceso real detrás del botón:** landing → clic → WhatsApp con mensaje ya escrito → el asistente conversa, resuelve dudas y aparta la fecha → enlace donde la persona pone sus datos, escoge fecha y paga (Mercado Pago: tarjetas y transferencia) → **pago confirmado = fecha reservada** → sesión de 60–90 min → **Manual en máximo 2 días hábiles** (lunes a sábado).
-> **La landing NO publica** los precios del plan mensual (se presentan en la sesión) ni muestra cifras del caso real (ver Sección 7). Lo único que se dice de dinero fuera del Diagnóstico es el presupuesto mínimo de pauta (S/ 400 a S/ 600 al mes).
+> **La landing NO publica** los precios del plan mensual (se presentan en la sesión) ni muestra cifras del caso real (ver Sección 7). Lo único que se dice de dinero fuera del Diagnóstico es el presupuesto mínimo de pauta (S/ 400 al mes, pagados directo a la plataforma).
 > **Nivel de consciencia (Schwartz):** consciente del problema, no de la solución.
 > **Estructura:** 12 secciones + VSL embebido (~4:30 min, guion en `GUIÓNDE VSL.md`) + video del caso.
 > **Vocabulario:** "camino de compra", "personas interesadas", "prospectos", "mensajes". Se entiende a la primera lectura.
@@ -23,17 +23,17 @@ Para creadores, coaches y consultores que ya tienen audiencia
 # Tu negocio no sufre por falta de tráfico, sino por falta de un sistema que convierta la atención en dinero predecible.
 
 **SUB-HEADLINE:**
-El Método Cero Caos ordena tu oferta, arma tu camino de compra y enciende tu pauta **recién el día 15**, sobre una base que ya puede convertir. Empiezas con un Diagnóstico de S/ 297 que se descuenta por completo si decides avanzar.
+El Método Cero Caos ordena tu oferta, arma tu camino de compra y enciende tu pauta **recién el día 15**, sobre una base que ya puede convertir. Empiezas con un Diagnóstico de S/ 300 que se descuenta por completo si decides avanzar.
 
 **[VIDEO VSL embebido]** (~4:30 min)
 
 **BOTÓN:** `Quiero mi Diagnóstico Cero Caos` → abre WhatsApp con el mensaje ya escrito
 
 **Microcopy:**
-Pago único de S/ 297 · Recibes tu Manual Cero Caos máximo 2 días hábiles después de tu sesión, o te devuelvo lo que pagaste.
+Pago único de S/ 300 · Recibes tu Manual Cero Caos máximo 2 días hábiles después de tu sesión, o te devuelvo lo que pagaste.
 
-*(Enlace: `https://wa.me/51921926452?text=Hola%20Carlos%2C%20quiero%20ordenar%20mi%20negocio.%20Escribo%20desde%20la%20landing%20por%20el%20Diagn%C3%B3stico%20Cero%20Caos%20de%20S%2F%20297.`)*
-> Mensaje predeterminado: "Hola Carlos, quiero ordenar mi negocio. Escribo desde la landing por el Diagnóstico Cero Caos de S/ 297."
+*(Enlace: `https://wa.me/51921926452?text=Hola%20Carlos%2C%20quiero%20ordenar%20mi%20negocio.%20Escribo%20desde%20la%20landing%20por%20el%20Diagn%C3%B3stico%20Cero%20Caos%20de%20S%2F%20300.`)*
+> Mensaje predeterminado: "Hola Carlos, quiero ordenar mi negocio. Escribo desde la landing por el Diagnóstico Cero Caos de S/ 300."
 
 ---
 
@@ -181,14 +181,14 @@ Apliqué el Método Cero Caos a un negocio de servicios de ticket alto que recib
 - Tu oferta es de ticket medio-alto.
 - Vendes "de casualidad": un mes entra bien y el siguiente nada.
 - Ya probaste una web, el botón "Promocionar" o un freelancer de anuncios.
-- Estás dispuesta/o a aparecer con tu cara y tu voz, a seguir un proceso ordenado y a cerrar las ventas que llegan. Esas dos tareas son tuyas: crear contenido y cerrar ventas.
-- Puedes destinar un presupuesto mínimo mensual en anuncios (entre S/ 400 y S/ 600 soles como base).
+- Estás dispuesto a seguir un proceso ordenado y concretar las ventas o citas que llegan. Crear contenido y cerrar ventas es tuyo; el sistema y la pauta son míos.
+- Puedes destinar un presupuesto mínimo de S/ 400 al mes en anuncios (pagados directo a la plataforma).
 
 **Esto NO es para ti si:**
 - Quieres "solo la web". (Si es así, no soy tu proveedor y te lo digo con respeto.)
 - Quieres que el marketing lo haga todo sin que aparezcas ni sigas el proceso.
 - Buscas "100 prospectos al día" o resultados en 30 días.
-- No tienes definido qué vender o hoy no cuentas con un presupuesto mínimo para pauta (S/ 400 a S/ 600 al mes).
+- No tienes definido qué vender o no puedes destinar al menos S/ 400 al mes en anuncios.
 - Vendes algo de ticket bajo y no tienes el volumen de ventas que lo compense. (Se evalúa en el Diagnóstico.)
 
 *(Este bloque es el filtro. No lo suavices.)*
@@ -202,19 +202,19 @@ Apliqué el Método Cero Caos a un negocio de servicios de ticket alto que recib
 
 Suma lo que ya gastaste en una web que no vende, en anuncios sin resultado y en chats que quedaron sin respuesta. Ese es el costo real de tu caos. En tu sesión lo calculamos juntos, con tus números reales.
 
-> ### Diagnóstico Cero Caos — **S/ 297** (pago único)
+> ### Diagnóstico Cero Caos — **S/ 300** (pago único)
 >
 > - **Sesión estratégica 1 a 1:** De 60 a 90 minutos por videollamada, conmigo en vivo.
 > - **Auditoría completa:** De tu oferta actual, tu perfil de Instagram y las fugas operativas en tu WhatsApp.
 > - **Manual Cero Caos:** Documento escrito y personalizado con la ruta exacta de acción para tu negocio.
 > - **Garantía de entrega:** Si no recibes tu Manual Cero Caos máximo 2 días hábiles (lunes a sábado) después de tu sesión, se te devuelve el 100% de tu dinero.
-> - **Beneficio clave:** El pago de los S/ 297 se descuenta al 100% si decides contratar la implementación del Método Cero Caos Completo dentro de los 7 días siguientes.
+> - **Beneficio clave:** El pago de los S/ 300 se descuenta al 100% si decides contratar la implementación del Método Cero Caos Completo dentro de los 7 días siguientes.
 
 **BOTÓN:** `Quiero agendar mi Diagnóstico Cero Caos`
-*Se abre mi WhatsApp con el mensaje ya escrito y mi asistente te guía para reservar tu fecha y pagar.*
+**Microcopy:**
+Pago único de S/ 300 · Recibes tu Manual Cero Caos máximo 2 días hábiles después de tu sesión, o te devuelvo lo que pagaste.
 
-**Nota importante:**
-La pauta requiere un presupuesto mensual directo en plataformas (ej. S/ 400 a S/ 600 al mes en Meta Ads/Google Ads). Si hoy no cuentas con él, el sistema completo espera, pero tu Diagnóstico te ordena las bases.
+*(Al hacer clic se abre WhatsApp con el mensaje ya escrito y el asistente te guía para reservar tu fecha y pagar. La landing ya no incluye la "Nota importante" sobre presupuesto en esta sección; el presupuesto mínimo se dice solo en la Sección 8.)*
 
 ---
 
@@ -224,7 +224,7 @@ La pauta requiere un presupuesto mensual directo en plataformas (ej. S/ 400 a S/
 
 **1. Garantía del Diagnóstico.** Si no recibes tu Manual Cero Caos máximo 2 días hábiles después de tu sesión, te devuelvo lo que pagaste.
 
-**2. Tus S/ 297 no se pierden.** Si decides avanzar dentro de los 7 días, se descuentan completos de tu primer pago.
+**2. Tus S/ 300 no se pierden.** Si decides avanzar dentro de los 7 días, se descuentan completos de tu primer pago.
 
 **3. Salida limpia.** Si algún día terminas tu plan mensual, te llevas el archivo de tu landing page, tu base de datos exportada en Excel (te la entrego en menos de 24 horas) y tu dominio si compraste uno propio. Solo se da de baja tu acceso a Coder App. Nada queda de rehén.
 
@@ -271,7 +271,7 @@ Empezamos por el principio. Reserva tu Diagnóstico Cero Caos y llévate tu ruta
 
 **BOTÓN FINAL:** `Quiero agendar mi Diagnóstico Cero Caos`
 
-**P.D.:** Si lo que buscas es solo una página web, o que el marketing lo haga todo sin que aparezcas, esto no es para ti. Si tienes audiencia, estás cansada/o de un negocio que vende de casualidad y quieres ordenarlo de verdad, empecemos por el Diagnóstico.
+**P.D.:** Si lo que buscas es solo una página web, o que el marketing lo haga todo sin que aparezcas, esto no es para ti. Si tienes audiencia, estás cansado de un negocio que vende de casualidad y quieres ordenarlo de verdad, empecemos por el Diagnóstico.
 
 ---
 
@@ -290,7 +290,7 @@ Este sitio no es parte del sitio web de Facebook, Meta Platforms, Inc. ni de Goo
 ## TEXTOS MENORES (pestaña, reproductores y etiquetas)
 
 - **Título de la pestaña (SEO):** Diagnóstico Cero Caos · Carlos Coder
-- **Descripción (Google / vista previa al compartir):** Ordena tu oferta, arma el camino por donde te compran y enciende la pauta el día 15. Empieza con el Diagnóstico Cero Caos de S/ 297.
+- **Descripción (Google / vista previa al compartir):** Ordena tu oferta, arma el camino por donde te compran y enciende la pauta el día 15. Empieza con el Diagnóstico Cero Caos de S/ 300.
 - **Reproductor del VSL (Sección 1):** botón "Dale play" · título accesible "Video Diagnóstico Cero Caos"
 - **Reproductor del caso (Sección 7):** botón "Mira el caso real" · título accesible "Video del caso real"
 - **Foto de la Sección 4:** pie "Foto referencial" (quitar cuando haya foto final)
@@ -300,12 +300,14 @@ Este sitio no es parte del sitio web de Facebook, Meta Platforms, Inc. ni de Goo
 
 # NOTAS DE COHERENCIA (revisar antes de publicar)
 
-1. **Presupuesto de pauta:** la landing dice **S/ 400 a S/ 600 al mes** (antes S/ 600). Alinear VSL, brochure y la conversación del asistente de WhatsApp.
+1. **Presupuesto de pauta:** la landing dice **mínimo S/ 400 al mes, pagados directo a la plataforma** (antes "S/ 400 a S/ 600"). Alinear VSL, brochure y la conversación del asistente de WhatsApp.
 2. **Cifras del caso:** la landing no muestra montos; el VSL (`GUIÓNDE VSL.md`) y el brochure pueden seguir mostrándolos. Decidir una sola postura.
 3. **Costos a terceros:** la landing ya no menciona WhatsApp API ni IA como gasto aparte. Se explica en la sesión.
 4. **Plan mensual:** no se publican precios; se presentan en la sesión (tabla de planes, 18% de factura, etc.).
 5. **Metadata vieja en `app/layout.tsx`:** su descripción aún dice "$79 USD… 60 minutos… 15 días". Hoy no se ve porque `app/page.tsx` la reemplaza, pero conviene corregirla o borrarla.
 6. **Sección 12:** el segundo párrafo ("Ahora imagina el mismo mes de siempre…") repite la idea de "¿La alternativa?" del primero. Considera dejar solo uno.
+7. **Sección 8:** se quitó "aparecer con tu cara y tu voz" y se sacó el rango S/ 400–600; ahora es mínimo S/ 400. Revisa que el VSL no diga lo contrario.
+8. **Concordancia de género:** la landing usa masculino neutro ("dispuesto", "cansado"); ya no hay "dispuesta/o" ni "cansada/o".
 
 # PENDIENTES
 

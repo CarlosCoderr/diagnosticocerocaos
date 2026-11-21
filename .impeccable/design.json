@@ -73,7 +73,7 @@
       "kind": "card",
       "refersTo": "ticket",
       "description": "Ficha blanca de la oferta con perforación discontinua entre la lista y el precio.",
-      "html": "<div class=\"ds-ticket\"><div class=\"ds-ticket-top\"><h3>Diagnóstico Cero Caos</h3></div><div class=\"ds-cut\"></div><div class=\"ds-ticket-bottom\"><span class=\"ds-price\">S/ 297</span></div></div>",
+      "html": "<div class=\"ds-ticket\"><div class=\"ds-ticket-top\"><h3>Diagnóstico Cero Caos</h3></div><div class=\"ds-cut\"></div><div class=\"ds-ticket-bottom\"><span class=\"ds-price\">S/ 300</span></div></div>",
       "css": ".ds-ticket { position: relative; max-width: 460px; background: #fff; border-radius: 28px; padding-bottom: 12px; box-shadow: 0 0 0 1px #e7e7e4, 0 40px 60px -32px rgba(0,0,0,0.28), 0 12px 22px -14px rgba(0,0,0,0.16); } .ds-ticket-top { padding: 36px 32px 28px; } .ds-ticket-top h3 { margin: 0; font-size: 1.5rem; font-weight: 600; letter-spacing: -0.03em; color: #262626; } .ds-cut { position: relative; height: 0; margin: 0 22px; border-top: 2px dashed #d4d4d0; } .ds-cut::before, .ds-cut::after { content: ''; position: absolute; top: -15px; width: 28px; height: 28px; border-radius: 50%; background: #f7f7f5; } .ds-cut::before { left: -36px; } .ds-cut::after { right: -36px; } .ds-ticket-bottom { padding: 28px 32px 14px; } .ds-price { font-size: 3rem; font-weight: 400; letter-spacing: -0.05em; line-height: 1; color: #262626; }"
     },
     {
