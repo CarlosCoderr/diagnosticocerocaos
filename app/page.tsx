@@ -304,7 +304,7 @@ const FAQ = [
   },
   {
     q: "¿Cómo se realiza la reserva y el pago?",
-    a: "Haces clic en el botón, conversas con el asistente para apartar tu fecha y realizas el pago seguro a través de Mercado Pago (que acepta tarjetas y transferencias). Pago confirmado = fecha reservada.",
+    a: "Haces clic en el botón, conversas con el asistente para apartar tu fecha y realizas el pago seguro a través de Culqui (que acepta tarjetas y transferencias). Pago confirmado = fecha reservada.",
   },
 ];
 
