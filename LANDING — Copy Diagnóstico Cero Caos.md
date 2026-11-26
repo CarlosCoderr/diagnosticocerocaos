@@ -3,7 +3,7 @@
 
 > **Rubro:** arquitectura y sistemas de venta digital para marcas personales.
 > **Decisión de diseño:** **UNA sola llamada a la acción en toda la página: el botón de WhatsApp directo.** Todos los botones (hero, oferta y cierre) hacen lo mismo; no hay segundo botón, ni agenda, ni descarga, ni formulario. Una sola puerta de entrada, el **Diagnóstico Cero Caos (S/ 300)**, con un solo camino por ahora: WhatsApp.
-> **Proceso real detrás del botón:** landing → clic → WhatsApp con mensaje ya escrito → el asistente conversa, resuelve dudas y aparta la fecha → enlace donde la persona pone sus datos, escoge fecha y paga (Culqui: tarjetas y transferencia) → **pago confirmado = fecha reservada** → sesión de 60–90 min → **Manual en máximo 2 días hábiles** (lunes a sábado).
+> **Proceso real detrás del botón:** landing → clic → WhatsApp con mensaje ya escrito → el asistente conversa, resuelve dudas y aparta la fecha → enlace donde la persona pone sus datos, escoge fecha y paga (Culqi: tarjetas y transferencia) → **pago confirmado = fecha reservada** → sesión de 60–90 min → **Manual en máximo 2 días hábiles** (lunes a sábado).
 > **La landing NO publica** los precios del plan mensual (se presentan en la sesión) ni muestra cifras del caso real (ver Sección 7). Lo único que se dice de dinero fuera del Diagnóstico es el presupuesto mínimo de pauta (S/ 400 al mes, pagados directo a la plataforma).
 > **Nivel de consciencia (Schwartz):** consciente del problema, no de la solución.
 > **Estructura:** 12 secciones + VSL embebido (~4:30 min, guion en `GUIÓNDE VSL.md`) + video del caso.
@@ -252,7 +252,7 @@ No. Justamente para eso es el diagnóstico. Si ya tienes herramientas, las audit
 El sistema se construye en una base de 15 días de trabajo estructurado. La pauta publicitaria se enciende recién el día 15, y desde ahí los resultados se miden con números reales y predecibles.
 
 **¿Cómo se realiza la reserva y el pago?**
-Haces clic en el botón, conversas con el asistente para apartar tu fecha y realizas el pago seguro a través de Culqui (que acepta tarjetas y transferencias). Pago confirmado = fecha reservada.
+Haces clic en el botón, conversas con el asistente para apartar tu fecha y realizas el pago seguro a través de Culqi (que acepta tarjetas y transferencias). Pago confirmado = fecha reservada.
 
 ---
 
