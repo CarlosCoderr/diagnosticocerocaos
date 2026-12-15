@@ -127,7 +127,7 @@ const FAILS = [
   {
     icon: "inbox",
     lead: "Nadie preparó el después del mensaje",
-    text: "Los chats de WhatsApp se acumularon, respondiste tarde o improvisaste cuando el prospecto ya se había enfriado. El embudo se rompió en el último paso.",
+    text: "Los chats de WhatsApp se acumularon, respondiste tarde o improvisaste cuando el prospecto ya se había enfriado. El camino de compra se rompió en el último paso.",
   },
 ];
 
@@ -190,7 +190,7 @@ const OFFER_INCLUDES = [
   {
     icon: "shield",
     title: "Garantía de entrega",
-    text: "Si no recibes tu Manual Cero Caos máximo 2 días hábiles (lunes a sábado) después de tu sesión, se te devuelve el 100% de tu dinero.",
+    text: "Si no recibes tu Manual Cero Caos máximo 3 días hábiles (lunes a sábado) después de tu sesión, se te devuelve el 100% de tu dinero.",
   },
   {
     icon: "credit",
@@ -264,7 +264,7 @@ const NOT_FOR_YOU = [
 const RISK = [
   {
     title: "Garantía del Diagnóstico",
-    text: "Si no recibes tu Manual Cero Caos máximo 2 días hábiles después de tu sesión, te devuelvo lo que pagaste.",
+    text: "Si no recibes tu Manual Cero Caos máximo 3 días hábiles después de tu sesión, te devuelvo lo que pagaste.",
     guarantee: true,
   },
   {
@@ -284,7 +284,7 @@ const RISK = [
 const FAQ = [
   {
     q: "¿Qué incluye exactamente el Diagnóstico Cero Caos?",
-    a: "Una sesión estratégica 1 a 1 de 60-90 minutos, auditoría completa de tu oferta y fugas en WhatsApp, y la entrega del Manual Cero Caos (tu ruta exacta de acción en máximo 2 días hábiles).",
+    a: "Una sesión estratégica 1 a 1 de 60-90 minutos, auditoría completa de tu oferta y fugas en WhatsApp, y la entrega del Manual Cero Caos (tu ruta exacta de acción en máximo 3 días hábiles).",
   },
   {
     q: "¿Por qué el Diagnóstico tiene un costo y no es gratis?",
@@ -292,7 +292,7 @@ const FAQ = [
   },
   {
     q: "¿Cuál es la garantía de entrega del Diagnóstico Cero Caos?",
-    a: "Tienes garantía total de entrega: si no recibes tu Manual Cero Caos en el plazo máximo de 2 días hábiles (lunes a sábado) después de tu sesión, se te devuelve el 100% de tu dinero.",
+    a: "Tienes garantía total de entrega: si no recibes tu Manual Cero Caos en el plazo máximo de 3 días hábiles (lunes a sábado) después de tu sesión, se te devuelve el 100% de tu dinero.",
   },
   {
     q: "¿Necesito tener una web o pasarela lista antes de empezar?",
@@ -304,7 +304,7 @@ const FAQ = [
   },
   {
     q: "¿Cómo se realiza la reserva y el pago?",
-    a: "Haces clic en el botón, conversas con el asistente para apartar tu fecha y realizas el pago seguro a través de Culqi (que acepta tarjetas y transferencias). Pago confirmado = fecha reservada.",
+    a: "Haces clic en el botón, conversas con el asistente para apartar tu fecha y realizas el pago seguro con Culqi (tarjeta o Yape), o por transferencia o Plin. Pago confirmado = fecha reservada.",
   },
 ];
 
@@ -345,7 +345,7 @@ export default function LandingWhatsappPage() {
           <VslPlayer />
           <div className="cta-stack" style={{ marginTop: 0 }}>
             <Cta />
-            <p className="micro">Pago único de S/ 300 · Recibes tu Manual Cero Caos máximo 2 días hábiles después de tu sesión, o te devuelvo lo que pagaste.</p>
+            <p className="micro">Pago único de S/ 300 · Recibes tu Manual Cero Caos máximo 3 días hábiles después de tu sesión, o te devuelvo lo que pagaste.</p>
           </div>
         </div>
       </section>
@@ -645,7 +645,7 @@ export default function LandingWhatsappPage() {
             </ul>
             <div className="offer-cta">
               <Cta>Quiero agendar mi Diagnóstico Cero Caos</Cta>
-              <p className="micro">Pago único de S/ 300 · Recibes tu Manual Cero Caos máximo 2 días hábiles después de tu sesión, o te devuelvo lo que pagaste.</p>
+              <p className="micro">Pago único de S/ 300 · Recibes tu Manual Cero Caos máximo 3 días hábiles después de tu sesión, o te devuelvo lo que pagaste.</p>
             </div>
           </div>
 
