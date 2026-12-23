@@ -1,10 +1,22 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { Playfair_Display } from "next/font/google";
 import { VslPlayer } from "@/components/VslPlayer";
 import { CaseVideo } from "@/components/CaseVideo";
 import { MirrorChecklist } from "@/components/MirrorChecklist";
 import { CheckIcon, CrossIcon } from "@/components/Icons";
+import { ScrollProgress } from "@/components/ScrollProgress";
 import "./landing.css";
+
+const accent = Playfair_Display({ subsets: ["latin"], style: "italic", weight: "400", display: "swap" });
+
+function RouteArrow() {
+  return (
+    <svg className="lp-route-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4 12h16M14 6l6 6-6 6" />
+    </svg>
+  );
+}
 
 export const metadata: Metadata = {
   title: "Diagnóstico Cero Caos · Carlos Coder",
@@ -319,6 +331,7 @@ function Cta({ children = CTA }: { children?: React.ReactNode }) {
 export default function LandingWhatsappPage() {
   return (
     <main id="inicio">
+      <ScrollProgress />
       {/* BARRA SUPERIOR · marquee en bucle */}
       <div className="lp-marquee" role="note" aria-label="Para creadores, coaches y consultores que ya tienen audiencia">
         <div className="lp-marquee-track" aria-hidden="true">
@@ -334,8 +347,8 @@ export default function LandingWhatsappPage() {
       <section className="block hero lp-hero">
         <div className="wrap">
           <h1 className="display">
-            Tu negocio no sufre por falta de tráfico, sino por falta de
-            <span className="highlight"> un sistema que convierta la atención en dinero predecible.</span>
+            Tu problema no es que te falten seguidores:
+            <span className="highlight"> es lo que pasa después de que te escriben.</span>
           </h1>
           <p className="hero-sub">
             El Método Cero Caos ordena tu oferta, arma tu camino de compra y enciende tu pauta{" "}
@@ -343,9 +356,9 @@ export default function LandingWhatsappPage() {
           </p>
 
           <VslPlayer />
-          <div className="cta-stack" style={{ marginTop: 0 }}>
+          <div className="cta-stack">
             <Cta />
-            <p className="micro">Pago único de S/ 300 · Recibes tu Manual Cero Caos máximo 3 días hábiles después de tu sesión, o te devuelvo lo que pagaste.</p>
+            <p className="micro">S/ 300, pago único · Tu Manual en máximo 3 días hábiles o te devuelvo el dinero.</p>
           </div>
         </div>
       </section>
@@ -389,11 +402,11 @@ export default function LandingWhatsappPage() {
           <h2 className="h2">
             Lo que te dijeron que hicieras, <span className="highlight">y por qué te dejó igual</span>
           </h2>
-          <p className="lead" style={{ marginBottom: 16 }}>
+          <p className="lead">
             El mercado dice: <em>“Necesitas una web más bonita, hacer reels virales y contratar una agencia
             que te traiga 100 prospectos al día.”</em>
           </p>
-          <p className="lead" style={{ marginBottom: 0 }}>
+          <p className="lead">
             Probablemente ya probaste una o varias de esas. Y todas fallan por la misma razón:
           </p>
           <ol className="fail-grid">
@@ -461,7 +474,7 @@ export default function LandingWhatsappPage() {
           <h2 className="h2">
             4 pasos, en este orden. <span className="highlight">La pauta va al final, no al principio.</span>
           </h2>
-          <ol className="steps" style={{ marginTop: 32 }}>
+          <ol className="steps">
             {STEPS.map((s, i) => (
               <li key={s.title} className="method-card">
                 <div className="method-head">
@@ -476,18 +489,29 @@ export default function LandingWhatsappPage() {
             ))}
           </ol>
 
-          <ol className="lp-timeline" aria-label="Línea de tiempo">
+          <ol className="lp-route" aria-label="Línea de tiempo">
             <li>
-              <span>Días 1–15</span>
-              Construcción
+              <span className="lp-route-when">Días 1–15</span>
+              <span className={accent.className}>Construcción</span>
+            </li>
+            <li className="lp-route-sep" aria-hidden="true">
+              <RouteArrow />
             </li>
             <li>
-              <span>Día 15</span>
-              Se enciende la pauta
+              <span className="lp-route-when">Día 15</span>
+              <span className={`lp-ring ${accent.className}`}>
+                Se enciende la pauta
+                <svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-hidden="true">
+                  <path pathLength="1" d="M168 12C132 1 62 2 28 14C-2 25 0 50 36 60C78 72 156 68 184 53C208 39 196 17 150 9C128 5 104 5 86 8" />
+                </svg>
+              </span>
+            </li>
+            <li className="lp-route-sep" aria-hidden="true">
+              <RouteArrow />
             </li>
             <li>
-              <span>Desde el día 15</span>
-              Medimos con números
+              <span className="lp-route-when">Desde el día 15</span>
+              <span className={accent.className}>Medimos con números</span>
             </li>
           </ol>
 
@@ -509,7 +533,7 @@ export default function LandingWhatsappPage() {
             No te obligo a vender por WhatsApp.{" "}
             <span className="highlight">Diseño el camino por donde tu cliente paga con menos fricción.</span>
           </h2>
-          <p className="lead text-center" style={{ marginInline: "auto", maxWidth: 980 }}>
+          <p className="lead">
             WhatsApp es una herramienta excelente, pero no es el único destino. La estructura de conversión se adapta a ti:
           </p>
           <ul className="adapt-grid">
@@ -578,31 +602,44 @@ export default function LandingWhatsappPage() {
 
       {/* 9 · PARA QUIÉN */}
       <section className="block">
-        <div className="wrap">
-          <h2 className="h2 text-center">
+        <div className="wrap lp-fit">
+          <h2 className="h2">
             <span className="highlight">Esto es para ti…</span> o no lo es
           </h2>
-          <div className="fit-grid">
-            <div className="fit-col fit-yes">
-              <h3>Esto SÍ es para ti si:</h3>
+          <p className="lp-fit-intro">
+            El Método Cero Caos no es para todos. Revisa estos puntos antes de escribirme, así ninguno de los dos pierde el tiempo.
+          </p>
+          <div className="lp-fit-grid">
+            <div className="lp-fit-col lp-fit-no">
+              <h3>
+                <span className="lp-fit-mark" aria-hidden="true">
+                  <CrossIcon size={18} />
+                </span>
+                Esto NO es para ti si:
+              </h3>
               <ul>
-                {FOR_YOU.map((t) => (
+                {NOT_FOR_YOU.map((t) => (
                   <li key={t}>
-                    <span className="fit-badge">
-                      <CheckIcon size={16} />
+                    <span className="lp-fit-dot" aria-hidden="true">
+                      <CrossIcon size={11} />
                     </span>
                     <span>{t}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="fit-col fit-no">
-              <h3>Esto NO es para ti si:</h3>
+            <div className="lp-fit-col lp-fit-yes">
+              <h3>
+                <span className="lp-fit-mark" aria-hidden="true">
+                  <CheckIcon size={18} />
+                </span>
+                Esto SÍ es para ti si:
+              </h3>
               <ul>
-                {NOT_FOR_YOU.map((t) => (
+                {FOR_YOU.map((t) => (
                   <li key={t}>
-                    <span className="fit-badge">
-                      <CrossIcon size={16} />
+                    <span className="lp-fit-dot" aria-hidden="true">
+                      <CheckIcon size={11} />
                     </span>
                     <span>{t}</span>
                   </li>
@@ -620,7 +657,7 @@ export default function LandingWhatsappPage() {
             Deja de adivinar qué falla en tu negocio.{" "}
             <span className="highlight">Empecemos por el principio.</span>
           </h2>
-          <p className="lp-sum" style={{ marginInline: "auto", textAlign: "center" }}>
+          <p className="lp-sum">
             Suma lo que ya gastaste en una web que no vende, en anuncios sin resultado y en chats que quedaron sin
             respuesta. Ese es el costo real de tu caos. En tu sesión lo calculamos juntos, con tus números reales.
           </p>
@@ -644,8 +681,8 @@ export default function LandingWhatsappPage() {
               ))}
             </ul>
             <div className="offer-cta">
-              <Cta>Quiero agendar mi Diagnóstico Cero Caos</Cta>
-              <p className="micro">Pago único de S/ 300 · Recibes tu Manual Cero Caos máximo 3 días hábiles después de tu sesión, o te devuelvo lo que pagaste.</p>
+              <Cta />
+              <p className="micro">S/ 300, pago único · Tu Manual en máximo 3 días hábiles o te devuelvo el dinero.</p>
             </div>
           </div>
 
@@ -674,10 +711,12 @@ export default function LandingWhatsappPage() {
       {/* 12 · FAQ */}
       <section className="block tint">
         <div className="wrap narrow">
-          <h2 className="h2 text-center">Preguntas frecuentes</h2>
+          <h2 className="h2 text-center">
+            Preguntas <span className="highlight">frecuentes</span>
+          </h2>
           <div className="faq-list">
-            {FAQ.map((f) => (
-              <details key={f.q}>
+            {FAQ.map((f, i) => (
+              <details key={f.q} open={i === 0}>
                 <summary>
                   <span>{f.q}</span>
                   <i aria-hidden="true" />
@@ -708,10 +747,10 @@ export default function LandingWhatsappPage() {
           <div className="cta-stack final-cta">
             <h3 className="final-cta-title">¿Listo para apagar el caos y ordenar tu negocio de verdad?</h3>
             <p className="final-cta-text">
-              Empezamos por el principio. Reserva tu Diagnóstico Cero Caos y llévate tu ruta exacta de acción máximo 2
+              Empezamos por el principio. Reserva tu Diagnóstico Cero Caos y llévate tu ruta exacta de acción máximo 3
               días hábiles después de tu sesión.
             </p>
-            <Cta>Quiero agendar mi Diagnóstico Cero Caos</Cta>
+            <Cta />
           </div>
 
           <p className="lp-ps">

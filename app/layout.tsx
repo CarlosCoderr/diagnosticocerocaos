@@ -11,7 +11,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "Diagnóstico Cero Caos · Carlos Coder",
   description:
-    "Sesión 1 a 1 de 60 minutos y un manual escrito para ver dónde se fuga tu dinero y cómo cerrarlo en 15 días. $79 USD con garantía de reembolso.",
+    "Sesión 1 a 1 de 60 a 90 minutos y un manual escrito con la ruta exacta para ordenar tu negocio. S/ 300, con garantía de entrega.",
   icons: {
     icon: { url: "/carlos-coder.svg", type: "image/svg+xml" },
     shortcut: "/carlos-coder.svg",

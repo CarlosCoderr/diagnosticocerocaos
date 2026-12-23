@@ -1,6 +1,20 @@
 /* Estilos exclusivos de /landing-whatsapp. Todo con prefijo "lp-" para no tocar la página principal.
    Reutiliza los tokens y clases base de globals.css (.block, .wrap, .card, .btn, .ticket, etc.). */
 
+/* Barra de avance de lectura: crece con el scroll */
+.lp-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+  height: 6px;
+  background: #6e8483;
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+}
+
 /* Barra superior con texto en bucle (efecto marquee) */
 .lp-marquee {
   background: #6e8483;
@@ -48,6 +62,9 @@
 .lp-hero .display {
   max-width: none;
   margin-inline: auto;
+  font-size: clamp(2.4rem, 5.6vw, 5rem);
+  letter-spacing: -0.04em;
+  line-height: 1.1;
 }
 
 /* Sección 4: 3 tarjetas + remate */
@@ -88,7 +105,7 @@
 }
 
 .fail-card p {
-  font-size: 1rem;
+  font-size: 18px;
   line-height: 1.55;
 }
 
@@ -136,57 +153,120 @@
 }
 
 /* Método */
-.lp-timeline {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0;
-  margin-top: 40px;
-  position: relative;
-}
-
-.lp-timeline li {
-  position: relative;
-  padding: 22px 20px 0 0;
-  border-top: 2px solid var(--line);
-  font-weight: 700;
+/* Ruta: oferta → camino → pauta, con el día 15 encerrado a mano */
+.lp-route {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  width: 100%;
+  margin-top: 56px;
+  font-size: clamp(1.25rem, 2.4vw, 1.75rem);
   color: var(--ink);
-  line-height: 1.35;
 }
 
-.lp-timeline li::before {
-  content: "";
-  position: absolute;
-  top: -7px;
-  left: 0;
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background: #6e8483;
+.lp-route li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
 }
 
-.lp-timeline span {
-  display: block;
-  font-size: 0.8rem;
+.lp-route li > span:not(.lp-route-when) {
+  font-style: italic;
+  padding-block: 6px;
+}
+
+.lp-route-when {
+  font-size: 0.9rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #6e8483;
-  margin-bottom: 4px;
+  color: #56696a;
 }
 
-@media (max-width: 640px) {
-  .lp-timeline {
-    grid-template-columns: 1fr;
-    gap: 22px;
+.lp-route .lp-route-sep {
+  flex: 1;
+  flex-direction: row;
+  gap: 0;
+  padding-bottom: 0.75em;
+}
+
+/* Línea que une cada hito y termina en la flecha */
+.lp-route-sep::before {
+  content: "";
+  flex: 1;
+  height: 1.5px;
+  margin-right: -17px;
+  align-self: center;
+  background: #6e8483;
+  opacity: 0.5;
+}
+
+.lp-route-arrow {
+  flex: none;
+  color: #6e8483;
+}
+
+.lp-ring {
+  position: relative;
+  padding: 6px 18px;
+  white-space: nowrap;
+}
+
+.lp-ring svg {
+  position: absolute;
+  inset: -6px -4px;
+  width: calc(100% + 8px);
+  height: calc(100% + 12px);
+  overflow: visible;
+  pointer-events: none;
+}
+
+.lp-ring path {
+  fill: none;
+  stroke: #6e8483;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  stroke-linecap: round;
+}
+
+/* El trazo se dibuja al hacer scroll, donde el navegador lo permite */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .lp-ring path {
+      vector-effect: none;
+      stroke-width: 1.4;
+      stroke-dasharray: 1;
+      animation: lp-ring linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
   }
-  .lp-timeline li {
-    border-top: 0;
-    border-left: 2px solid var(--line);
-    padding: 0 0 0 20px;
+}
+
+@keyframes lp-ring {
+  from {
+    stroke-dashoffset: 1;
   }
-  .lp-timeline li::before {
-    top: 4px;
-    left: -7px;
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .lp-route {
+    flex-direction: column;
+    align-items: center;
+  }
+  .lp-route .lp-route-sep {
+    flex: none;
+    padding-bottom: 0;
+  }
+  .lp-route-sep::before {
+    display: none;
+  }
+  .lp-route-arrow {
+    rotate: 90deg;
   }
 }
 
@@ -204,7 +284,7 @@
 
 .lp-note p {
   color: #fff;
-  font-size: 1.05rem;
+  font-size: 18px;
   line-height: 1.6;
 }
 
@@ -249,12 +329,12 @@
 }
 
 .method-card p {
-  font-size: 1rem;
+  font-size: 18px;
   line-height: 1.55;
 }
 
 .lp-note h3 {
-  font-size: 1.05rem;
+  font-size: 20px;
   font-weight: 800;
   letter-spacing: -0.02em;
   margin-bottom: 6px;
@@ -290,7 +370,7 @@
 }
 
 .adapt-card p {
-  font-size: 1rem;
+  font-size: 18px;
   line-height: 1.55;
 }
 
@@ -313,7 +393,7 @@
 
 .adapt-note {
   margin-top: 12px;
-  font-size: 0.95rem;
+  font-size: 18px;
   font-style: italic;
 }
 
@@ -321,76 +401,6 @@
   .adapt-grid {
     grid-template-columns: 1fr;
   }
-}
-
-/* Oferta */
-.lp-table-wrap {
-  max-width: 720px;
-  margin: 0 auto;
-  overflow-x: auto;
-}
-
-.lp-table {
-  width: 100%;
-  border-collapse: collapse;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  overflow: hidden;
-  font-size: 1rem;
-}
-
-.lp-table th,
-.lp-table td {
-  text-align: left;
-  vertical-align: top;
-  padding: 16px 20px;
-  border-bottom: 1px solid var(--line);
-  color: var(--ink-2);
-}
-
-.lp-table thead th {
-  background: var(--card);
-  color: var(--ink);
-  font-weight: 800;
-}
-
-.lp-table tbody th {
-  color: var(--ink);
-  font-weight: 700;
-  width: 38%;
-}
-
-.lp-table tr:last-child th,
-.lp-table tr:last-child td {
-  border-bottom: 0;
-}
-
-.lp-includes {
-  max-width: 720px;
-  margin: 40px auto 0;
-}
-
-.lp-includes h3 {
-  font-size: 1.15rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  margin-bottom: 16px;
-}
-
-.lp-includes ul {
-  display: grid;
-  gap: 12px;
-}
-
-.lp-includes li {
-  display: flex;
-  gap: 12px;
-  align-items: flex-start;
-}
-
-.lp-includes li .check {
-  margin-top: 0;
 }
 
 /* Prueba */
@@ -455,12 +465,13 @@
 
 .lp-result p {
   color: #fff;
-  font-size: 1.05rem;
+  font-size: 18px;
   line-height: 1.6;
 }
 
 .lp-result strong {
   color: #a9c1bf;
+  font-size: 20px;
 }
 
 .lp-result b {
@@ -472,61 +483,8 @@
   font-size: 0.95rem;
 }
 
-.lp-media {
-  display: grid;
-  gap: 16px;
-}
-
-.lp-ph {
-  position: relative;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  background: #0b1220;
-  color: #fff;
-  border-radius: var(--radius);
-  overflow: hidden;
-  padding: 24px;
-}
-
-.lp-ph-shot {
-  aspect-ratio: 16 / 10;
-  background:
-    linear-gradient(135deg, rgba(110, 132, 131, 0.35), rgba(11, 18, 32, 0.9)),
-    #0b1220;
-}
-
-.lp-ph-video {
-  aspect-ratio: 16 / 9;
-}
-
-.lp-ph strong {
-  display: block;
-  font-size: 0.8rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: #a8bdbc;
-  margin-bottom: 6px;
-}
-
-.lp-ph span {
-  font-weight: 600;
-}
-
-.lp-ph .player-play {
-  margin-bottom: 12px;
-}
-
-.lp-joined {
-  margin-top: 40px;
-  font-size: clamp(1.1rem, 1.9vw, 1.3rem);
-  font-weight: 700;
-  color: var(--ink);
-}
-
 /* Inversión */
 .lp-sum {
-  max-width: 68ch;
   margin-bottom: 36px;
   font-size: 1.125rem;
 }
@@ -563,42 +521,11 @@
   margin: 0;
 }
 
-.lp-steps-final {
-  display: grid;
-  gap: 10px;
-  text-align: left;
-  max-width: 640px;
-  margin: 0 auto;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: clamp(22px, 3vw, 30px);
-}
-
-.lp-steps-final li strong {
-  color: var(--ink);
-}
-
 .lp-ps {
   margin: 32px auto 0;
   max-width: 68ch;
   text-align: left;
   font-size: 1rem;
-}
-
-/* Sección 7 y 10: bloques de texto sin precios */
-.lp-includes p {
-  font-size: 1.0625rem;
-  line-height: 1.7;
-}
-
-.lp-after {
-  display: grid;
-  gap: 18px;
-  max-width: 720px;
-  margin: 40px auto 0;
-  font-size: 1.0625rem;
-  line-height: 1.7;
 }
 
 /* Espejo: cuadrícula de tarjetas de dolor (2 col. escritorio, 1 móvil) */
@@ -666,7 +593,7 @@
 }
 
 .mirror-text {
-  font-size: 1rem;
+  font-size: 18px;
   line-height: 1.55;
 }
 
@@ -714,7 +641,7 @@
   border: 1px solid var(--line);
   border-radius: calc(var(--radius) - 8px);
   padding: 18px 20px;
-  font-size: 1rem;
+  font-size: 18px;
   line-height: 1.5;
   color: var(--ink-2);
 }
@@ -736,7 +663,7 @@
 
 .mirror-next {
   margin-top: 16px;
-  font-size: 0.98rem;
+  font-size: 18px;
   color: #6b7280;
   font-style: italic;
 }
@@ -747,17 +674,97 @@
   }
 }
 
-/* Sección 10: insignias de los puntos */
-.fit-badge {
+/* Para quién es: titular a la izquierda y dos paneles, primero el "no" */
+
+.lp-fit-intro {
+  max-width: 56ch;
+  margin-top: 4px;
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  line-height: 1.6;
+}
+
+.lp-fit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 44px;
+}
+
+.lp-fit-col {
+  padding: clamp(22px, 2.6vw, 30px);
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+/* El panel del "sí" es el que resalta */
+.lp-fit-yes {
+  background: #fff;
+  border: 2px solid var(--ink);
+}
+
+.lp-fit-col h3 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.lp-fit-mark,
+.lp-fit-dot {
   flex: none;
   display: grid;
   place-items: center;
-  width: 26px;
-  height: 26px;
-  margin-top: 1px;
   border-radius: 50%;
-  background: var(--accent);
+}
+
+.lp-fit-mark {
+  width: 36px;
+  height: 36px;
+}
+
+.lp-fit-dot {
+  width: 22px;
+  height: 22px;
+  margin-top: 3px;
+}
+
+.lp-fit-no .lp-fit-mark,
+.lp-fit-no .lp-fit-dot {
+  background: var(--no);
   color: #fff;
+}
+
+.lp-fit-yes .lp-fit-mark,
+.lp-fit-yes .lp-fit-dot {
+  background: var(--yes);
+  color: #fff;
+}
+
+.lp-fit-col li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+.lp-fit-col li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+@media (max-width: 720px) {
+  .lp-fit-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Oferta única (climax) */
@@ -768,7 +775,7 @@
 .offer-name {
   text-align: center;
   padding: clamp(24px, 3.5vw, 32px) 24px 0;
-  font-size: 0.85rem;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -776,7 +783,9 @@
 }
 
 .offer-ticket .price {
+  padding: clamp(28px, 4vw, 30px);
   padding-top: 8px;
+  font-size: 70px;
 }
 
 .offer-list {
@@ -798,7 +807,7 @@
 .offer-list strong {
   display: block;
   color: var(--ink);
-  font-size: 1.05rem;
+  font-size: 20px;
   margin-bottom: 2px;
 }
 
@@ -815,7 +824,6 @@
   justify-content: center;
   text-align: center;
 }
-
 
 /* Cierre final: llamado directo */
 .final-cta {
@@ -873,4 +881,123 @@
   color: #fff;
   background-size: cover;
   background-position: center;
+}
+
+/* =====================================================================
+   SISTEMA DE LA LANDING: una sola norma para todas las secciones.
+   Si una sección nueva necesita título, introducción o tarjeta,
+   súmala a estas listas en vez de darle estilos propios.
+   ===================================================================== */
+
+#inicio {
+  --head-gap: 48px;
+  --panel-gap: 22px;
+  --panel-pad: clamp(22px, 2.6vw, 30px);
+}
+
+/* 1 · Anchos: los de .wrap (1200px) y .wrap.narrow (860px), en globals.css */
+
+/* 2 · Encabezado de sección: título e introducción centrados */
+#inicio :is(.h2, .final-cta-title) {
+  margin: 0 auto 20px;
+  text-align: center;
+  font-size: clamp(2.2rem, 5.4vw, 4rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+#inicio .final-cta-title {
+  margin: 0 auto 10px;
+}
+
+#inicio :is(.mirror-sub, .lp-fit-intro) {
+  max-width: 62ch;
+}
+
+#inicio :is(.lead, .mirror-sub, .lp-sum, .lp-fit-intro) {
+  margin: 0 auto 16px;
+  font-size: clamp(1.125rem, 1.8vw, 1.25rem);
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Misma distancia entre el encabezado y el contenido */
+#inicio :is(.mirror-grid, .fail-grid, .steps, .adapt-grid, .lp-fit-grid, .offer-ticket, .lp-risk, .faq-list, .lp-case) {
+  margin-top: var(--head-gap);
+}
+
+/* En las secciones de dos columnas el título acompaña a su columna */
+#inicio :is(.about-copy, .lp-case) .h2 {
+  margin-inline: 0;
+  text-align: left;
+}
+
+/* 3 · Tarjetas: mismo borde, radio, relleno y sin sombras */
+#inicio :is(.mirror-card, .mirror-models, .fail-card, .method-card, .adapt-card, .adapt-close, .callout, .lp-fit-col) {
+  padding: var(--panel-pad);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: none;
+}
+
+#inicio :is(.offer-ticket, .lp-note, .fail-punch, .lp-result, .case-video, .faq-list details) {
+  box-shadow: none;
+}
+
+#inicio :is(.offer-ticket, .lp-note, .fail-punch, .lp-result, .case-video) {
+  border-radius: var(--radius);
+}
+
+/* Excepciones que comunican algo: marcado, garantía y el "sí" */
+#inicio .mirror-card.is-checked {
+  border-color: #6e8483;
+}
+
+#inicio .callout-guarantee {
+  border-color: #15803d;
+}
+
+#inicio .lp-fit-yes {
+  border: 2px solid #15803d;
+  background: var(--yes-bg);
+}
+
+#inicio :is(.mirror-grid, .fail-grid, .steps, .adapt-grid, .lp-fit-grid, .lp-risk) {
+  gap: var(--panel-gap);
+}
+
+/* 4 · Texto dentro de las tarjetas */
+#inicio :is(.fail-card, .method-card, .adapt-card, .adapt-close, .callout, .lp-fit-col) h3,
+#inicio .mirror-models-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+#inicio :is(.fail-card, .method-card, .adapt-card, .adapt-close, .callout) p,
+#inicio :is(.mirror-text, .mirror-models-list li, .lp-fit-col li, .offer-list li, .lp-case li, .lp-future p, .final-cta-text, .about-copy p) {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Ajustes responsive */
+/* En celular "(pago único)" va justo debajo del precio */
+@media (max-width: 600px) {
+  .offer-ticket .price span {
+    display: block;
+    line-height: 1.4;
+  }
+}
+
+/* En tablet la foto y el texto se apilan: en dos columnas el texto quedaba muy angosto */
+@media (max-width: 900px) {
+  #inicio .about {
+    grid-template-columns: 1fr;
+  }
+  #inicio .about .portrait {
+    width: 100%;
+    max-width: 440px;
+    margin-inline: auto;
+  }
 }
