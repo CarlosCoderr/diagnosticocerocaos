@@ -195,6 +195,15 @@ a {
   max-width: 100%;
 }
 
+@media (max-width: 600px) {
+  .btn-lg {
+    width: 100%;
+  }
+  .cta-second {
+    display: block;
+  }
+}
+
 .btn:hover {
   background: var(--cta-hover);
   transform: scale(1.02);

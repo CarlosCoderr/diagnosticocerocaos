@@ -26,11 +26,16 @@ export const metadata: Metadata = {
 
 const WA_NUMBER = "51921926452";
 const WA_URL = `https://wa.me/${WA_NUMBER}?text=Hola%20Carlos%2C%20quiero%20ordenar%20mi%20negocio.%20Escribo%20desde%20la%20landing%20por%20el%20Diagn%C3%B3stico%20Cero%20Caos%20de%20S%2F%20300.`;
-const CTA = "Quiero mi Diagnóstico Cero Caos";
+// En celular "Cero Caos" baja a una segunda línea (ver .cta-second en globals.css)
+const CTA = (
+  <span>
+    Quiero mi Diagnóstico <span className="cta-second">Cero Caos</span>
+  </span>
+);
 
 const MIRROR = [
   {
-    text: "Es domingo por la noche. Abres tu WhatsApp y los chats de la semana pasada siguen ahí, sin respuesta. Alguien preguntó el precio, nadie le contestó a tiempo, y ya no volvió.",
+    text: "Domingo por la noche: abres WhatsApp y los chats de la semana siguen sin responder. Alguien preguntó el precio, no le contestaste a tiempo y ya no volvió.",
     quote: "“Me dejan en visto.”",
   },
   {
@@ -129,17 +134,17 @@ const FAILS = [
   {
     icon: "pieces",
     lead: "Cada intento arreglaba una sola pieza",
-    text: "Mandaste a diseñar la web, luego probaste con los anuncios o te obsesionaste con el contenido. Ninguna de esas piezas sueltas ordenaba el negocio por completo.",
+    text: "Hiciste la web, probaste anuncios o creaste contenido por separado. Piezas sueltas que nunca ordenaron el negocio.",
   },
   {
     icon: "shuffle",
     lead: "Tráfico hacia una oferta mezclada",
-    text: "Llevaste gente a un perfil o landing donde ofrecías de todo a la vez (asesorías, cursos, guías). Si el cliente potencial no entiende qué comprar al primer vistazo, simplemente se va.",
+    text: "Mandaste gente a un perfil con todo mezclado (asesorías, cursos, guías). Si el cliente no entiende qué comprar rápido, se va.",
   },
   {
     icon: "inbox",
     lead: "Nadie preparó el después del mensaje",
-    text: "Los chats de WhatsApp se acumularon, respondiste tarde o improvisaste cuando el prospecto ya se había enfriado. El camino de compra se rompió en el último paso.",
+    text: "Los chats se acumularon, respondiste tarde o improvisaste con el prospecto frío. La venta se rompió al final.",
   },
 ];
 
@@ -152,7 +157,7 @@ const STEPS = [
   {
     icon: "layout",
     title: "Infraestructura Técnica Integrada",
-    text: "Construimos tu landing page de conversión y un camino de compra adaptado a tu negocio como pasarela de pago, agenda de citas o calificación por WhatsApp, más el mensaje y contenido principal que no puede faltar.",
+    text: "Creamos tu landing de conversión con el flujo de compra ideal para tu negocio (pago directo, agenda o filtro por WhatsApp), incluyendo los mensajes clave que no pueden faltar.",
   },
   {
     icon: "chat",
@@ -285,7 +290,7 @@ const RISK = [
   },
   {
     title: "Salida limpia",
-    text: "Si algún día terminas tu plan mensual, te llevas el archivo de tu landing page, tu base de datos exportada en Excel (te la entrego en menos de 24 horas) y tu dominio si compraste uno propio. Solo se da de baja tu acceso a Coder App. Nada queda de rehén.",
+    text: "Al cancelar tu plan, conservas tu landing, tu dominio propio y tu base en Excel en menos de 24 h. Solo pierdes acceso a Coder App.",
   },
   {
     title: "Sin promesas infladas",
@@ -387,11 +392,12 @@ export default function LandingWhatsappPage() {
           <div className="mirror-close">
             <p className="closing">
               <strong>No es tu culpa, y tampoco es tu audiencia.</strong> Tienes un
-              negocio que funciona por casualidad. <span className="highlight">Y eso se puede ordenar.</span>
+              negocio que funciona por casualidad. <strong><span className="highlight">Y eso se puede ordenar. Dale clic al botón ↓</span></strong>
             </p>
-            <p className="mirror-next">
-              Si te reconociste, sigue leyendo: te cuento por qué nada de lo que probaste te funcionó. ↓
-            </p>
+            <div className="cta-stack">
+              <Cta />
+              <p className="micro">S/ 300, pago único · Tu Manual en máximo 3 días hábiles o te devuelvo el dinero.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -515,13 +521,15 @@ export default function LandingWhatsappPage() {
             </li>
           </ol>
 
-          <div className="lp-note">
-            <h3>Una aclaración necesaria</h3>
-            <p>
-              En mi rubro se vende “resultados mañana” porque lanzan campañas sin preparar nada. Yo te cuento la verdad:
-              primero se construye. Por eso no prometo resultados mágicos en 30 días ni listas masivas de prospectos
-              vacíos. Primero ordenamos la casa.
+          <div className="mirror-close">
+            <p className="closing">
+              <strong>Una aclaración necesaria.</strong> Otros prometen “resultados mañana”; yo primero construyo.{" "}
+              <strong><span className="highlight">No hay magia en 30 días ni listas de prospectos vacíos.</span></strong>
             </p>
+          </div>
+          <div className="cta-stack">
+            <Cta />
+            <p className="micro">S/ 300, pago único · Tu Manual en máximo 3 días hábiles o te devuelvo el dinero.</p>
           </div>
         </div>
       </section>
@@ -584,18 +592,17 @@ export default function LandingWhatsappPage() {
               </ul>
               <div className="lp-result">
                 <p>
-                  <strong>Resultado:</strong> con una inversión de dinero en anuncios,{" "}
-                  <b>en la primera semana llegaron 17 personas interesadas</b>. En <b>menos de 10 días</b>, contando el
-                  seguimiento por WhatsApp y una llamada, <b>cerraron un cliente de ticket alto</b>, que luego continuó
-                  con ellos en retención mensual.
+                  <strong>Resultado:</strong> con inversión en anuncios,{" "}
+                  <b>llegaron 17 interesados en la primera semana.</b>. Con seguimiento por WhatsApp y una llamada, <b>en menos de 10 días</b> cerraron un <b>cliente de ticket alto</b> que pasó a retención mensual.
                 </p>
               </div>
-              <p className="lp-disclaimer">
-                <strong>Aclaración importante:</strong> El caso real obtenido con el sistema implementado y operado por el cliente. <strong>Los resultados varían según cada negocio.</strong>
-              </p>
             </div>
 
             <CaseVideo />
+          </div>
+          <div className="cta-stack">
+            <Cta />
+            <p className="micro">S/ 300, pago único · Tu Manual en máximo 3 días hábiles o te devuelvo el dinero.</p>
           </div>
         </div>
       </section>
@@ -607,7 +614,7 @@ export default function LandingWhatsappPage() {
             <span className="highlight">Esto es para ti…</span> o no lo es
           </h2>
           <p className="lp-fit-intro">
-            El Método Cero Caos no es para todos. Revisa estos puntos antes de escribirme, así ninguno de los dos pierde el tiempo.
+            El Método Cero Caos no es para todos. Revisa estos puntos antes.
           </p>
           <div className="lp-fit-grid">
             <div className="lp-fit-col lp-fit-no">
@@ -646,6 +653,10 @@ export default function LandingWhatsappPage() {
                 ))}
               </ul>
             </div>
+          </div>
+          <div className="cta-stack">
+            <Cta />
+            <p className="micro">S/ 300, pago único · Tu Manual en máximo 3 días hábiles o te devuelvo el dinero.</p>
           </div>
         </div>
       </section>
@@ -724,6 +735,10 @@ export default function LandingWhatsappPage() {
                 <p>{f.a}</p>
               </details>
             ))}
+          </div>
+          <div className="cta-stack">
+            <Cta />
+            <p className="micro">S/ 300, pago único · Tu Manual en máximo 3 días hábiles o te devuelvo el dinero.</p>
           </div>
         </div>
       </section>

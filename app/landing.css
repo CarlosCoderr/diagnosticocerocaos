@@ -270,24 +270,6 @@
   }
 }
 
-.lp-note {
-  margin-top: 40px;
-  background: var(--ink-2);
-  border-left: 4px solid #6e8483;
-  border-radius: var(--radius);
-  padding: clamp(24px, 3.5vw, 36px);
-}
-
-.lp-note h3 {
-  color: #a9c1bf;
-}
-
-.lp-note p {
-  color: #fff;
-  font-size: 18px;
-  line-height: 1.6;
-}
-
 /* Método: tarjetas numeradas */
 .method-card {
   background: #fff;
@@ -331,13 +313,6 @@
 .method-card p {
   font-size: 18px;
   line-height: 1.55;
-}
-
-.lp-note h3 {
-  font-size: 20px;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  margin-bottom: 6px;
 }
 
 /* Sección 7: canal flexible */
@@ -458,24 +433,25 @@
 }
 
 .lp-result {
-  background: var(--ink-2);
+  background: #fff;
+  border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: clamp(24px, 3.5vw, 36px);
 }
 
 .lp-result p {
-  color: #fff;
+  color: var(--ink);
   font-size: 18px;
   line-height: 1.6;
 }
 
 .lp-result strong {
-  color: #a9c1bf;
+  color: #6e8483;
   font-size: 20px;
 }
 
 .lp-result b {
-  color: #fff;
+  color: var(--ink);
 }
 
 .lp-disclaimer {
@@ -659,13 +635,6 @@
 
 .mirror-close .closing {
   margin: 0 auto;
-}
-
-.mirror-next {
-  margin-top: 16px;
-  font-size: 18px;
-  color: #6b7280;
-  font-style: italic;
 }
 
 @media (max-width: 800px) {
@@ -941,11 +910,11 @@
   box-shadow: none;
 }
 
-#inicio :is(.offer-ticket, .lp-note, .fail-punch, .lp-result, .case-video, .faq-list details) {
+#inicio :is(.offer-ticket, .fail-punch, .lp-result, .case-video, .faq-list details) {
   box-shadow: none;
 }
 
-#inicio :is(.offer-ticket, .lp-note, .fail-punch, .lp-result, .case-video) {
+#inicio :is(.offer-ticket, .fail-punch, .lp-result, .case-video) {
   border-radius: var(--radius);
 }
 
