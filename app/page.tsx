@@ -748,11 +748,10 @@ export default function LandingWhatsappPage() {
         <div className="wrap narrow">
           <div className="lp-future">
             <p>
-              Imagina arrancar el mes con tu oferta ordenada, cero chats al aire y pauta trayendo prospectos calificados que ya saben cuánto cuesta tu servicio. Sin suposiciones, solo métricas claras y control de tu negocio. ¿La alternativa? Otro domingo respondiendo chats a ciegas y otro mes intentando adivinar a ver si entra algo.
+              Imagina arrancar el mes con tu oferta ordenada, cero chats al aire y prospectos calificados que ya saben el precio. Métricas claras y control total de tu negocio.
             </p>
             <p>
-              Ahora imagina el mismo mes de siempre. Otro domingo con chats sin responder. Otra semana de tutoriales.
-              Otro mes que vas a decidir “a ver si entra algo”.
+              Ahora imagina el mes de siempre: otro domingo con chats sin responder, otra semana de tutoriales y decidiendo “a ver si entra algo”.
             </p>
             <p className="closing">
               La diferencia entre un escenario y el otro es <span className="highlight">una sesión y un documento.</span>
