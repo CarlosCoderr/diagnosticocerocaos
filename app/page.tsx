@@ -19,7 +19,7 @@ function RouteArrow() {
 }
 
 export const metadata: Metadata = {
-  title: "Diagnóstico Cero Caos · Carlos Coder",
+  title: "Ventas para coaches y consultores | Diagnóstico Cero Caos",
   description:
     "Ordena tu oferta, arma el camino por donde te compran y enciende la pauta el día 15. Empieza con el Diagnóstico Cero Caos de S/ 300.",
 };

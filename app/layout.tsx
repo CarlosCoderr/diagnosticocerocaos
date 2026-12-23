@@ -9,7 +9,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Diagnóstico Cero Caos · Carlos Coder",
+  title: "Ventas para coaches y consultores | Diagnóstico Cero Caos",
   description:
     "Sesión 1 a 1 de 60 a 90 minutos y un manual escrito con la ruta exacta para ordenar tu negocio. S/ 300, con garantía de entrega.",
   icons: {
