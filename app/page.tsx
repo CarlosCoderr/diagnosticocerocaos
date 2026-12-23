@@ -21,7 +21,7 @@ function RouteArrow() {
 export const metadata: Metadata = {
   title: "Ventas para coaches y consultores | Diagnóstico Cero Caos",
   description:
-    "Ordena tu oferta, arma el camino por donde te compran y enciende la pauta el día 15. Empieza con el Diagnóstico Cero Caos de S/ 300.",
+    "¿Tienes audiencia pero vendes de casualidad? Ordeno tu oferta, tu camino de compra y tu pauta. Empieza con el Diagnóstico Cero Caos de S/ 300.",
 };
 
 const WA_NUMBER = "51921926452";
